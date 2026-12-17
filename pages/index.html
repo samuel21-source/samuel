@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Discover the city | Explore London</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body data-page="home">
+    <header class="site-header" id="site-header"></header>
+
+    <main>
+      <!-- Hero Banner -->
+      <section class="hero" aria-label="Introduction">
+        <img
+          src="../media/london.jpg"
+          alt="Aerial dusk view of the River Thames, Tower Bridge, and Canary Wharf in London"
+          class="hero-bg"
+        />
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="container hero-content">
+          <p class="hero-eyebrow">Your city. Your adventure.</p>
+          <h1 class="hero-title">
+            London is calling.
+            <span class="hero-title-accent">Go explore.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Iconic sights, leafy escapes and local favourites. Find your own way
+            through a city full of stories.
+          </p>
+          <a href="attractions.html" class="btn-primary">
+            Discover London <span aria-hidden="true">&#8599;</span>
+          </a>
+        </div>
+        <span class="hero-caption">The River Thames &middot; London</span>
+      </section>
+
+      <!-- Three-Step Strip -->
+      <section class="steps-strip" aria-label="How the guide works">
+        <div class="container steps-grid">
+          <div class="step-item">
+            <span class="step-title">01 / Discover</span>
+            <span class="step-desc">Find somewhere unforgettable</span>
+          </div>
+          <div class="step-item">
+            <span class="step-title">02 / Save</span>
+            <span class="step-desc">Keep your favourite places</span>
+          </div>
+          <div class="step-item">
+            <span class="step-title">03 / Explore</span>
+            <span class="step-desc">Make the city your own</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Places -->
+      <section class="home-section">
+        <div class="container">
+          <p class="eyebrow">A good place to start</p>
+          <div class="section-header-row">
+            <div>
+              <h2 class="section-title">Meet your next favourite.</h2>
+              <p class="section-lead">
+                A few London classics, each with a story to tell.
+              </p>
+            </div>
+            <a href="attractions.html" class="text-link">
+              Explore all places <span aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+
+          <div class="cards-grid" id="featured-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- Editorial Split Feature -->
+      <section class="home-section">
+        <div class="container">
+          <div class="split-feature">
+            <div class="split-media">
+              <img
+                src="../media/camden-market.jpg"
+                alt="Camden Lock bridge and bustling street market stalls in Camden"
+              />
+            </div>
+            <div class="split-content">
+              <p class="eyebrow">Beyond the postcard</p>
+              <h2 class="section-title">
+                One city.<br />
+                A thousand little<br />
+                discoveries.
+              </h2>
+              <p>
+                Take the scenic route. Wander through a market, pause beside
+                the river, or find a patch of green away from the rush. London
+                rewards a little curiosity.
+              </p>
+              <a href="about.html" class="text-link">
+                Get to know London <span aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Saved Places CTA Banner -->
+      <section class="home-section-last">
+        <div class="container">
+          <div class="cta-banner">
+            <div>
+              <p class="cta-eyebrow">Your London, collected</p>
+              <h2 class="cta-title">See something you love? Save it.</h2>
+              <p class="cta-subtitle">
+                Tap the heart to keep your favourite places in one handy list.
+              </p>
+            </div>
+            <a href="favourites.html" class="btn-white">
+              Open My Places <span aria-hidden="true">&#8594;</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="site-footer"></footer>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>

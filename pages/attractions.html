@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explore London | Attractions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body data-page="explore">
+    <header class="site-header" id="site-header"></header>
+
+    <main>
+      <section class="page-section">
+        <div class="container">
+          <p class="eyebrow">Find your kind of London</p>
+          <h1 class="page-title">A city worth exploring.</h1>
+          <p class="section-lead">
+            From famous landmarks to your next favourite market. Search,
+            discover and save the places that speak to you.
+          </p>
+
+          <div class="filter-panel" role="search" aria-label="Filter London places">
+            <div class="field-group">
+              <label class="field-label" for="search-input">Search places</label>
+              <input
+                type="search"
+                id="search-input"
+                class="field-input"
+                placeholder="Try Tower Bridge, parks or Southwark..."
+                autocomplete="off"
+              />
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="category-select">Category</label>
+              <select id="category-select" class="field-select">
+                <option value="all">All</option>
+                <option value="Landmark">Landmark</option>
+                <option value="Museum">Museum</option>
+                <option value="Park">Park</option>
+                <option value="Food">Food</option>
+                <option value="Shopping">Shopping</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="results-bar">
+            <p class="results-count" id="explore-count">6 places to explore</p>
+            <button
+              type="button"
+              id="reset-filters-btn"
+              class="btn-outline"
+              hidden
+            >
+              Clear filters
+            </button>
+          </div>
+
+          <div class="cards-grid" id="explore-grid" aria-live="polite"></div>
+
+          <div class="empty-state" id="explore-empty" hidden>
+            <h2 class="empty-state-title">No matching places found.</h2>
+            <p class="empty-state-text">
+              Try a different keyword, borough name, or switch back to all categories.
+            </p>
+            <button type="button" id="empty-reset-btn" class="btn-primary">
+              Show all places <span aria-hidden="true">&#8594;</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="site-footer"></footer>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>

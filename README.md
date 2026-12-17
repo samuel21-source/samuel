@@ -6,18 +6,19 @@ An editorial London city guide web application rebuilt using **only HTML, CSS, a
 
 ```text
 d:\assigmnet\
-├── index.html          # Home page (hero, 3-step strip, featured places, split feature, CTA)
-├── attractions.html    # Explore page with live DOM search & category filtering
-├── favourites.html     # My Places shortlist persisted in browser localStorage
-├── about.html          # About London editorial page with interactive DOM topic tabs
-├── contact.html        # Enquiry page with client-side DOM form validation
-├── credits.html        # Photo credits page
+├── pages/
+│   ├── index.html          # Home page (hero, 3-step strip, featured places, split feature, CTA)
+│   ├── attractions.html    # Explore page with live DOM search & category filtering
+│   ├── favourites.html     # My Places shortlist persisted in browser localStorage
+│   ├── about.html          # About London editorial page with interactive DOM topic tabs
+│   ├── contact.html        # Enquiry page with client-side DOM form validation
+│   └── credits.html        # Photo credits page
 ├── css/
-│   └── style.css       # Editorial layout, typography, responsive grid, modal & components
+│   └── style.css           # Editorial layout, typography, responsive grid, modal & components
 ├── js/
-│   └── script.js       # Pure DOM manipulation, filtering, modal, tabs & localStorage state
-├── media/              # Local photographs for hero and attraction cards
-└── README.md           # Project documentation
+│   └── script.js           # Pure DOM manipulation, filtering, modal, tabs & localStorage state
+├── media/                  # Local photographs for hero and attraction cards
+└── README.md               # Project documentation
 ```
 
 ## Key Features (DOM Manipulation)

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About London | Explore London</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600;1,700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body data-page="about">
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <section class="page-section">
+      <div class="container">
+        <p class="eyebrow">Beyond the postcard</p>
+        <h1 class="page-title">Two thousand years on the Thames.</h1>
+        <p class="section-lead">
+          A city built from riverside villages, royal parks, historic markets
+          and lively neighbourhoods &mdash; each with its own rhythm and story.
+        </p>
+
+        <div class="about-hero-split">
+          <div>
+            <h2 class="section-title">A capital made for wandering.</h2>
+            <p class="info-text">
+              Founded by the Romans as Londinium nearly two millennia ago,
+              London has continually reinvented itself while keeping its
+              history visible on every corner. Walk from a 19th-century iron
+              bridge to a world-renowned museum, then turn down a narrow lane
+              into an open-air food market.
+            </p>
+            <p class="info-text">
+              What makes the city memorable isn&rsquo;t ticking off a checklist
+              &mdash; it&rsquo;s leaving time to slow down, cross the river on
+              foot, and discover the local corners between the landmarks.
+            </p>
+            <div style="margin-top: 22px; display: flex; gap: 14px; flex-wrap: wrap;">
+              <a href="attractions.html" class="btn-primary">
+                Browse all places <span aria-hidden="true">&#8599;</span>
+              </a>
+              <a href="credits.html" class="btn-outline">Photo credits</a>
+            </div>
+          </div>
+
+          <div class="about-media">
+            <img src="../media/tower-bridge.jpg" alt="Tower Bridge illuminated at twilight over the River Thames" />
+            <p class="about-media-caption">
+              Tower Bridge at dusk, linking Tower Hamlets and Southwark across
+              the Thames.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-stats">
+          <div class="stat-card">
+            <div class="stat-value">32 Boroughs</div>
+            <p class="stat-label">
+              Plus the historic City of London, forming a patchwork of distinct
+              local neighbourhoods.
+            </p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">3,000+ Parks</div>
+            <p class="stat-label">
+              Green spaces, royal gardens and riverside walks covering nearly a
+              fifth of Greater London.
+            </p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">1863</div>
+            <p class="stat-label">
+              The year the London Underground opened as the world&rsquo;s first
+              subterranean railway.
+            </p>
+          </div>
+        </div>
+
+
+        <div class="tabs-shell" id="about-tabs">
+          <div class="tab-buttons" role="tablist" aria-label="London guide topics">
+            <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="neighbourhoods">
+              Neighbourhoods
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="transport">
+              Getting Around
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tips">
+              Local Tips
+            </button>
+          </div>
+          <div id="about-tab-panel" aria-live="polite"></div>
+        </div>
+
+        <div class="cta-banner">
+          <div>
+            <p class="cta-eyebrow">Plan your route</p>
+            <h2 class="cta-title">Ready to build your London shortlist?</h2>
+            <p class="cta-subtitle">
+              Explore landmarks, museums, parks and markets, and save your
+              favourites for later.
+            </p>
+          </div>
+          <a href="attractions.html" class="btn-white">
+            Start exploring <span aria-hidden="true">&#8594;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="../js/script.js"></script>
+</body>
+
+</html>
